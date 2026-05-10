@@ -1,0 +1,23 @@
+{
+  "name": "restaurant-ai-agent",
+  "version": "1.0.0",
+  "description": "Multi-tenant AI order agent for restaurants — WhatsApp, SMS, Voice",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "test-agent": "node test-agent.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "sql.js": "^1.12.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "twilio": "^5.3.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
